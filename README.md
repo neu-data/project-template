@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/neu-data/.github/main/assets/banner.svg" alt="Neudata Consulting Ltd" width="100%" />
+<img src="https://raw.githubusercontent.com/neu-data/.github/main/assets/banner.svg" alt="Chisqor Consulting Ltd" width="100%" />
 
 # Project title
 
@@ -79,17 +79,17 @@ Place the raw data in `data/raw/` (obtain it from the secure project storage —
 
 ## Data protection
 
-Raw and processed data are **excluded from version control** via `.gitignore`. Never commit personal, patient-level or confidential data, or credentials. See the [Neudata security policy](https://github.com/neu-data/.github/blob/main/SECURITY.md).
+Raw and processed data are **excluded from version control** via `.gitignore`. Never commit personal, patient-level or confidential data, or credentials. See the [Chisqor security policy](https://github.com/neu-data/.github/blob/main/SECURITY.md).
 
 ## Contributing
 
-See the [Neudata contributing guidelines](https://github.com/neu-data/.github/blob/main/CONTRIBUTING.md).
+See the [Chisqor contributing guidelines](https://github.com/neu-data/.github/blob/main/CONTRIBUTING.md).
 
 ---
 
 <div align="center">
 
-**Neudata Consulting Ltd** · *Insight. Impact. Innovation.*
-[www.neu-data.com](https://www.neu-data.com) · [contact@neu-data.com](mailto:contact@neu-data.com)
+**Chisqor Consulting Ltd** · *Insight. Impact. Innovation.*
+[chisqor.com](https://chisqor.com) · [info@chisqor.com](mailto:info@chisqor.com)
 
 </div>

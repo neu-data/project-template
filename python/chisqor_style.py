@@ -1,12 +1,12 @@
-"""Neudata matplotlib style.
+"""Chisqor matplotlib style.
 
-Palette sampled from the Neudata logo — see
+Palette sampled from the Chisqor logo — see
 https://github.com/neu-data/.github/blob/main/BRAND.md
 """
 
 import matplotlib as mpl
 
-NEUDATA_COLS = {
+CHISQOR_COLS = {
     "teal": "#055F56",
     "blue": "#0B376C",
     "navy": "#04242F",
@@ -16,14 +16,14 @@ NEUDATA_COLS = {
 }
 
 
-def use_neudata_style() -> None:
-    """Apply the Neudata palette and a clean layout to matplotlib."""
+def use_chisqor_style() -> None:
+    """Apply the Chisqor palette and a clean layout to matplotlib."""
     mpl.rcParams.update(
         {
-            "axes.prop_cycle": mpl.cycler(color=list(NEUDATA_COLS.values())),
+            "axes.prop_cycle": mpl.cycler(color=list(CHISQOR_COLS.values())),
             "axes.titleweight": "bold",
-            "axes.titlecolor": NEUDATA_COLS["navy"],
-            "axes.labelcolor": NEUDATA_COLS["navy"],
+            "axes.titlecolor": CHISQOR_COLS["navy"],
+            "axes.labelcolor": CHISQOR_COLS["navy"],
             "axes.spines.top": False,
             "axes.spines.right": False,
             "axes.grid": True,
